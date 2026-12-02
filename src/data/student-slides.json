@@ -158,5 +158,13 @@
     "title": "Escape Velocity, Satellites & Kepler’s Laws",
     "url": "/gravitation/escape-velocity-and-satellites",
     "detail": "34 interactive slides"
+  },
+  {
+    "slug": "shm",
+    "chapter": "SHM",
+    "kind": "Slides",
+    "title": "Simple Harmonic Motion",
+    "url": "/shm/simple-harmonic-motion",
+    "detail": "26 interactive slides"
   }
 ]
