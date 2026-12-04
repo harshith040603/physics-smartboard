@@ -166,5 +166,13 @@
     "title": "Simple Harmonic Motion",
     "url": "/shm/simple-harmonic-motion",
     "detail": "35 interactive slides"
+  },
+  {
+    "slug": "shm",
+    "chapter": "SHM",
+    "kind": "Slides",
+    "title": "SHM Equations and Graphs",
+    "url": "/shm/shm-equations-and-graphs",
+    "detail": "36 interactive slides"
   }
 ]

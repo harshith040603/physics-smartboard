@@ -88,6 +88,6 @@ export const chapters: Chapter[] = [
     titleAccent: 'SHM',
     blurb: 'Explore oscillations and the defining features of simple harmonic motion.',
     status: 'ready',
-    activities: 1,
+    activities: 2,
   },
 ];
