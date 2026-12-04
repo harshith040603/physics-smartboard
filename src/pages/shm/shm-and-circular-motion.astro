@@ -1,0 +1,206 @@
+---
+import StudioLayout from '../../layouts/StudioLayout.astro';
+import '../../styles/shm.css';
+---
+<StudioLayout title="SHM and Circular Motion - Physics with Harshith" chapterChip="Physics · SHM">
+
+  <!-- =========== HOME =========== -->
+  <section id="home" class="screen active">
+    <div class="hero">
+      <h1>SHM and <span class="accent">Circular Motion</span></h1>
+      <p>SHM is a shadow. Spin a ball round a circle at constant speed, look at its shadow on a line, and you get SHM - and the sine graph - for free.</p>
+      <div style="margin-top:16px;">
+        <button class="sh-btn" onclick="location.href='/shm'">‹ Back to SHM</button>
+      </div>
+    </div>
+    <div class="grid">
+
+      <div class="tile" onclick="go('shadow')">
+        <div class="tile-num">01</div>
+        <div class="tile-icon ic-shadow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M16 5v14" stroke-dasharray="2 2.4"/><path d="M3 20h18"/><circle cx="16" cy="5" r="1.6" fill="#fff"/></svg></div>
+        <h3>The Shadow</h3>
+        <p>A ball goes round at constant speed. Its shadow on the line moves to and fro between -A and A: that shadow is in SHM.</p>
+        <span class="tile-go">Start ›</span>
+      </div>
+
+      <div class="tile" onclick="go('sine')">
+        <div class="tile-num">02</div>
+        <div class="tile-icon ic-sine"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2.5-8 5.5-8 8 0s5.5 8 8 0"/><path d="M2 12h20"/></svg></div>
+        <h3>Circle to Sine Graph</h3>
+        <p>Take the shadow's x every 30°, stand it up at its time, and the dots build a sine wave. One revolution, one wave.</p>
+        <span class="tile-go">Start ›</span>
+      </div>
+
+      <div class="tile" onclick="go('match')">
+        <div class="tile-num">03</div>
+        <div class="tile-icon ic-match"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="12" r="5"/><path d="M14 12c1.3-4 2.7-4 4 0s2.7 4 4 0"/><path d="M11.5 12h1.5"/></svg></div>
+        <h3>What Matches</h3>
+        <p>Radius is amplitude, angular speed is ω, starting angle is φ, one revolution is one oscillation. Change one, watch both.</p>
+        <span class="tile-go">Start ›</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========== 1 · THE SHADOW =========== -->
+  <section id="shadow" class="screen">
+    <div class="scr-head">
+      <button class="back-btn" onclick="go('home')">‹ Back</button>
+      <div>
+        <div class="scr-title">The Shadow</div>
+        <div class="scr-sub">Uniform circular motion → SHM. Drag the ball to move it by hand.</div>
+      </div>
+    </div>
+
+    <div class="sh-controls">
+      <div class="sh-btns">
+        <button class="sh-btn primary" id="shPlay">❚❚ Pause</button>
+        <button class="sh-btn" id="shReset">↺ Reset</button>
+      </div>
+      <div class="sh-ctrl">
+        <label>Radius A <span class="sh-val" id="shAVal">5.0 cm</span></label>
+        <input type="range" id="shA" min="2" max="8" step="0.5" value="5">
+      </div>
+      <div class="sh-ctrl">
+        <label>Angular speed ω <span class="sh-val" id="shWVal">1.0 rad/s</span></label>
+        <input type="range" id="shW" min="0.3" max="2.5" step="0.1" value="1">
+      </div>
+      <div class="sh-btns">
+        <button class="sh-btn" id="shVel">Velocity</button>
+        <button class="sh-btn" id="shAcc">Acceleration</button>
+        <button class="sh-btn" id="shOnly">Hide the circle</button>
+      </div>
+    </div>
+
+    <div class="sh-canvas" id="shShadowCanvas"></div>
+
+    <div class="sh-readouts">
+      <div class="sh-readout"><small>Angle turned ωt</small><div class="sh-ro" id="shTh">0°</div></div>
+      <div class="sh-readout"><small>Shadow x</small><div class="sh-ro" id="shX">0.00 cm</div></div>
+      <div class="sh-readout"><small>Shadow velocity v</small><div class="sh-ro small" id="shV">-</div></div>
+      <div class="sh-readout"><small>Shadow acceleration a</small><div class="sh-ro small" id="shAc">-</div></div>
+    </div>
+
+    <div class="sh-work">
+      <div class="sh-work-lab">The shadow, right now</div>
+      <div class="sh-work-line" id="shWork"></div>
+    </div>
+
+    <div class="sh-keybox">
+      <b>The ball's speed never changes. The shadow's does.</b> At the ends (x = ±A) the ball is moving straight up or down, so the shadow stops: v = 0, |a| is biggest. At O the ball is moving sideways, so the shadow is fastest: v = Aω, a = 0. And the horizontal part of the centripetal pull is always a = -ω²x: exactly the SHM condition.
+    </div>
+  </section>
+
+  <!-- =========== 2 · CIRCLE TO SINE GRAPH =========== -->
+  <section id="sine" class="screen">
+    <div class="scr-head">
+      <button class="back-btn" onclick="go('home')">‹ Back</button>
+      <div>
+        <div class="scr-title">Circle to Sine Graph</div>
+        <div class="scr-sub">Stand the shadow's x up at its time t. The tops trace x = A sin ωt.</div>
+      </div>
+    </div>
+
+    <div class="sh-chips" id="snTabs">
+      <button class="sh-chip active" data-mode="step">1 · Step by 30°</button>
+      <button class="sh-chip" data-mode="run">2 · Run continuously</button>
+    </div>
+
+    <div class="sh-controls">
+      <div class="sh-btns" id="snStepBtns">
+        <button class="sh-btn primary" id="snNext">Next 30° ›</button>
+        <button class="sh-btn" id="snAuto">▶ Auto</button>
+        <button class="sh-btn" id="snJoin">Join the dots</button>
+        <button class="sh-btn" id="snReset">↺ Reset</button>
+      </div>
+      <div class="sh-btns" id="snRunBtns" style="display:none;">
+        <button class="sh-btn primary" id="snPlay">❚❚ Pause</button>
+        <button class="sh-btn" id="snRunReset">↺ Restart</button>
+        <button class="sh-btn" data-period="10">Slow</button>
+        <button class="sh-btn on" data-period="6">Normal</button>
+        <button class="sh-btn" data-period="3">Fast</button>
+      </div>
+    </div>
+
+    <div class="sh-canvas" id="shSineCanvas"></div>
+
+    <div class="sh-readouts">
+      <div class="sh-readout"><small>Angle turned ωt</small><div class="sh-ro" id="snTh">0°</div></div>
+      <div class="sh-readout"><small>Time t</small><div class="sh-ro small" id="snT">0</div></div>
+      <div class="sh-readout"><small>x = A sin ωt</small><div class="sh-ro" id="snX">0</div></div>
+      <div class="sh-readout"><small>Revolutions = waves</small><div class="sh-ro small" id="snRev">0</div></div>
+    </div>
+
+    <div class="sh-keybox">
+      <b>One revolution of the ball = one full wave on the graph.</b> Ball at the top: x = 0. A quarter turn later it is at the far right: x = +A, the crest. At the bottom x = 0 again, at the far left x = -A, the trough. Back to the top: one period T.
+    </div>
+  </section>
+
+  <!-- =========== 3 · WHAT MATCHES =========== -->
+  <section id="match" class="screen">
+    <div class="scr-head">
+      <button class="back-btn" onclick="go('home')">‹ Back</button>
+      <div>
+        <div class="scr-title">Circle Quantities ↔ SHM Quantities</div>
+        <div class="scr-sub">Change something on the circle and see what it does to the wave. Tap a card to highlight it.</div>
+      </div>
+    </div>
+
+    <div class="sh-controls">
+      <div class="sh-btns">
+        <button class="sh-btn primary" id="mtPlay">❚❚ Pause</button>
+        <button class="sh-btn" id="mtReset">↺ Restart</button>
+      </div>
+      <div class="sh-ctrl">
+        <label>Radius A <span class="sh-val" id="mtAVal">5.0 cm</span></label>
+        <input type="range" id="mtA" min="2" max="8" step="0.5" value="5">
+      </div>
+      <div class="sh-ctrl">
+        <label>Angular speed ω <span class="sh-val" id="mtWVal">1.0 rad/s</span></label>
+        <input type="range" id="mtW" min="0.5" max="3" step="0.1" value="1">
+      </div>
+      <div class="sh-ctrl">
+        <label>Starting angle φ <span class="sh-val" id="mtPVal">0°</span></label>
+        <input type="range" id="mtP" min="-180" max="180" step="15" value="0">
+      </div>
+    </div>
+
+    <div class="sh-canvas" id="shMatchCanvas"></div>
+
+    <div class="sh-cards" id="mtCards">
+      <div class="sh-card" data-card="1">
+        <div class="sh-num" style="background:#00A0E3;">1</div>
+        <div><h4>Radius of the circle</h4><p>= amplitude A</p></div>
+      </div>
+      <div class="sh-card" data-card="2">
+        <div class="sh-num" style="background:#f59e0b;">2</div>
+        <div><h4>Angular speed of the ball</h4><p>= angular frequency ω of the SHM</p></div>
+      </div>
+      <div class="sh-card" data-card="3">
+        <div class="sh-num" style="background:#e8645a;">3</div>
+        <div><h4>Angle (ωt + φ) from the top</h4><p>= phase of the SHM; φ = starting angle</p></div>
+      </div>
+      <div class="sh-card" data-card="4">
+        <div class="sh-num" style="background:#2D5990;">4</div>
+        <div><h4>One revolution</h4><p>= one oscillation, T = 2π/ω</p></div>
+      </div>
+    </div>
+
+    <div class="sh-readouts">
+      <div class="sh-readout"><small>Period T = 2π/ω</small><div class="sh-ro" id="mtT">6.28 s</div></div>
+      <div class="sh-readout"><small>Revolutions</small><div class="sh-ro" id="mtRev">0</div></div>
+      <div class="sh-readout"><small>Oscillations</small><div class="sh-ro" id="mtOsc">0</div></div>
+      <div class="sh-readout"><small>x at t = 0</small><div class="sh-ro small" id="mtX0">0</div></div>
+    </div>
+
+    <div class="sh-work">
+      <div class="sh-work-lab">The equation of this SHM</div>
+      <div class="sh-work-line" id="mtWork"></div>
+    </div>
+  </section>
+
+</StudioLayout>
+
+<script>
+  import '../../scripts/shm-circular';
+</script>

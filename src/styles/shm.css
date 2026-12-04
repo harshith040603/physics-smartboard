@@ -1,0 +1,99 @@
+/* ═══════════ SHM - chapter styles ═══════════
+   Self-contained: every class the SHM animation pages need lives here. */
+
+/* ── tile icons ── */
+.ic-shadow{background:linear-gradient(135deg,#102757,#00A0E3);}
+.ic-sine{background:linear-gradient(135deg,#9f1239,#fb7185);}
+.ic-match{background:linear-gradient(135deg,#b45309,#fbbf24);}
+
+/* ── pane tabs ── */
+.sh-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}
+.sh-chip{
+  font-family:'Montserrat';font-weight:700;font-size:16.5px;
+  padding:10px 18px;border-radius:999px;border:2px solid rgba(41,89,144,.25);
+  background:var(--white);color:var(--nine-deep);cursor:pointer;transition:.15s;
+}
+.sh-chip.active{background:var(--nine-dark);color:#fff;border-color:var(--nine-dark);}
+
+/* ── controls ── */
+.sh-controls{
+  display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;
+  background:var(--white);border-radius:18px;padding:18px 26px;
+  box-shadow:var(--shadow);margin-bottom:16px;
+}
+.sh-ctrl{display:flex;flex-direction:column;gap:10px;min-width:240px;flex:1;}
+.sh-ctrl label{
+  font-family:'Montserrat';font-weight:700;font-size:18px;color:var(--nine-deep);
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;white-space:nowrap;
+}
+.sh-val{font-family:'Montserrat';font-weight:700;color:var(--nine-dark);font-size:19.5px;}
+.sh-ctrl input[type=range]{width:100%;accent-color:var(--nine-accent);height:12px;border-radius:10px;background-color:#d3dfee;cursor:pointer;margin:12px 0;}
+.sh-btns{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.sh-btn{
+  font-family:'Montserrat';font-weight:700;font-size:16px;
+  padding:14px 20px;border-radius:12px;cursor:pointer;transition:.15s;
+  border:2px solid rgba(41,89,144,.2);background:#fff;color:var(--nine-dark);
+}
+.sh-btn:hover{border-color:var(--nine-accent);}
+.sh-btn:active{transform:scale(.96);}
+.sh-btn.primary{background:var(--nine-accent);color:#fff;border-color:var(--nine-accent);}
+.sh-btn.primary:hover{background:#0090cf;}
+.sh-btn.on{background:var(--nine-dark);color:#fff;border-color:var(--nine-dark);}
+.sh-btn:disabled{opacity:.4;cursor:default;}
+
+/* ── canvas ── */
+.sh-canvas{
+  background:var(--white);border-radius:18px;box-shadow:var(--shadow);
+  overflow:hidden;margin-bottom:16px;min-height:420px;
+}
+.sh-canvas canvas{display:block;touch-action:none;}
+
+/* ── readouts ── */
+.sh-readouts{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:14px;}
+.sh-readout{background:var(--white);border-radius:14px;padding:11px 20px;min-width:170px;box-shadow:0 3px 12px rgba(41,89,144,.08);}
+.sh-readout small{
+  display:block;font-family:'Montserrat';font-weight:700;font-size:12.5px;
+  letter-spacing:1.2px;color:var(--nine-dark);opacity:.72;margin-bottom:3px;text-transform:uppercase;
+}
+.sh-ro{font-family:'Montserrat';font-weight:800;font-size:25px;color:var(--nine-dark);font-variant-numeric:tabular-nums;}
+.sh-ro.small{font-size:19px;color:var(--nine-navy);}
+
+/* ── live derivation strip ── */
+.sh-work{
+  background:#fff;border-radius:16px;box-shadow:var(--shadow);
+  padding:16px 24px;margin-bottom:16px;
+}
+.sh-work-line{font-size:21px;color:var(--nine-navy);margin:8px 0;overflow-x:auto;}
+.sh-work-lab{
+  font-family:'Montserrat';font-weight:700;font-size:13px;letter-spacing:1.4px;
+  text-transform:uppercase;color:var(--nine-dark);opacity:.7;margin-bottom:4px;
+}
+
+.sh-keybox{
+  margin-top:12px;padding:15px 19px;border-radius:12px;font-size:19px;line-height:1.55;
+  background:rgba(245,158,11,.10);border-left:5px solid var(--amber);color:var(--nine-navy);
+}
+.sh-keybox b{color:var(--nine-dark);}
+
+/* ── circle ↔ SHM match cards ── */
+.sh-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:16px;}
+.sh-card{
+  display:flex;gap:14px;align-items:flex-start;cursor:pointer;
+  background:#fff;border-radius:16px;padding:15px 18px;
+  border:2px solid rgba(41,89,144,.18);transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.sh-card:active{transform:scale(.98);}
+.sh-card.on{border-color:var(--nine-accent);box-shadow:0 0 0 4px rgba(0,160,227,.18),var(--shadow);}
+.sh-card .sh-num{
+  flex-shrink:0;width:38px;height:38px;border-radius:50%;color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Montserrat';font-weight:800;font-size:18px;
+}
+.sh-card h4{font-family:'Montserrat';font-weight:800;font-size:18.5px;color:var(--nine-dark);margin-bottom:3px;}
+.sh-card p{font-size:17px;color:var(--nine-navy);font-weight:600;line-height:1.4;}
+
+@media (max-width:640px){
+  .sh-chip{font-size:13.5px;padding:8px 13px;}
+  .sh-controls{padding:16px;gap:14px;}
+  .sh-ro{font-size:21px;}
+}
