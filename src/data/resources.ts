@@ -5,6 +5,7 @@ export interface Worksheet {
 }
 
 export const satPapers: Worksheet[] = [
+  { label: 'Class 11 Test Booklet', url: '/downloads/sat-papers/class-11-test-booklet.pdf' },
   { label: 'Set A - Physics Test', url: '/downloads/sat-papers/set-a.pdf' },
   { label: 'Set B - Physics Test', url: '/downloads/sat-papers/set-b.pdf' },
 ];
