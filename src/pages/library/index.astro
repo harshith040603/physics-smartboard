@@ -7,17 +7,17 @@ import slides from '../../data/student-slides.json';
 const resources = chapterResources.flatMap(ch => {
   const common = { slug: ch.slug, chapter: ch.title + ch.titleAccent };
   return [
-    ...ch.worksheets.map(ws => ({ ...common, kind: 'Assignment', title: ws.label, url: ws.url, detail: 'PDF practice sheet' })),
+    ...ch.worksheets.map(ws => ({ ...common, kind: 'Worksheet', title: ws.label, url: ws.url, detail: 'PDF practice sheet' })),
     ...(ch.notes ? [{ ...common, kind: 'Notes', title: ch.notes.label, url: ch.notes.url, detail: 'PDF study notes' }] : []),
     ...(ch.sheets ?? []).map(sheet => ({ ...common, kind: 'Notes', title: sheet.label, url: sheet.url, detail: 'PDF reference and practice' })),
   ];
 });
 const all = [...resources, ...slides, ...satPapers.map(p => ({
-  slug: 'revision', chapter: 'Revision', kind: 'Assignment', title: p.label, url: p.url, detail: 'PDF test paper',
+  slug: 'revision', chapter: 'SAT Exams', kind: 'Worksheet', title: p.label, url: p.url, detail: 'PDF test paper',
 }))].map(item => ({ ...item, ...additions.find(extra => extra.url === item.url) }));
 const unique = [...new Map(all.map(item => [item.url, item])).values()];
 const chapters = [...new Map(unique.map(item => [item.slug, item.chapter])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
-const kinds = ['Assignment', 'Notes', 'Slides'];
+const kinds = ['Assignment', 'Worksheet', 'Notes', 'Slides'];
 ---
 <StudioLayout title="Student Library - Physics with Harshith" chapterChip="Student Library">
   <section class="screen active library">
@@ -29,7 +29,7 @@ const kinds = ['Assignment', 'Notes', 'Slides'];
     <form class="library-filters" role="search" onsubmit="return false">
       <label>Find a resource<input id="library-search" type="search" placeholder="Try radiation, work, or calorimetry…" /></label>
       <label>Chapter<select id="library-chapter"><option value="">All chapters</option>{chapters.map(([slug, name]) => <option value={slug}>{name}</option>)}</select></label>
-      <label>What do you need?<select id="library-kind"><option value="">Everything</option>{kinds.map(kind => <option value={kind}>{kind === 'Assignment' ? 'Assignments' : kind}</option>)}</select></label>
+      <label>What do you need?<select id="library-kind"><option value="">Everything</option>{kinds.map(kind => <option value={kind}>{kind === 'Assignment' ? 'Assignments' : kind === 'Worksheet' ? 'Worksheets' : kind}</option>)}</select></label>
       <button type="reset">Clear filters</button>
     </form>
     <p id="library-count" role="status">{unique.length} resources ready to explore</p>
@@ -117,7 +117,7 @@ const kinds = ['Assignment', 'Notes', 'Slides'];
     box-shadow: 0 2px 0 #24365309;
   }
   .library .library-card[hidden] { display: none; }
-  .library-card[data-kind="Assignment"] { --format-bg: #fae5c5; --format-ink: #754a26; }
+  .library-card[data-kind="Assignment"], .library-card[data-kind="Worksheet"] { --format-bg: #fae5c5; --format-ink: #754a26; }
   .library-card[data-kind="Notes"] { --format-bg: #dcf3e9; --format-ink: #275e51; }
   .library-resource { display: flex; gap: 13px; align-items: flex-start; margin-bottom: 12px; }
   .library-format { display: grid; place-items: center; flex: 0 0 46px; height: 46px; border-radius: 9px; background: var(--format-bg); color: var(--format-ink); }
