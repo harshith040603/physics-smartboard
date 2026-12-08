@@ -174,5 +174,13 @@
     "title": "SHM Equations and Graphs",
     "url": "/shm/shm-equations-and-graphs",
     "detail": "36 interactive slides"
+  },
+  {
+    "slug": "shm",
+    "chapter": "SHM",
+    "kind": "Slides",
+    "title": "Characteristics of SHM",
+    "url": "/shm/characteristics-of-shm",
+    "detail": "31 interactive slides"
   }
 ]
