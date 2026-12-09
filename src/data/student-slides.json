@@ -182,5 +182,13 @@
     "title": "Characteristics of SHM",
     "url": "/shm/characteristics-of-shm",
     "detail": "34 interactive slides"
+  },
+  {
+    "slug": "shm",
+    "chapter": "SHM",
+    "kind": "Slides",
+    "title": "SHM in a Spring–Mass System",
+    "url": "/shm/shm-in-a-spring-mass-system",
+    "detail": "19 interactive slides"
   }
 ]
