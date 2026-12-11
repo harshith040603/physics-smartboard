@@ -190,5 +190,13 @@
     "title": "SHM in a Spring–Mass System",
     "url": "/shm/shm-in-a-spring-mass-system",
     "detail": "23 interactive slides"
+  },
+  {
+    "slug": "shm",
+    "chapter": "SHM",
+    "kind": "Slides",
+    "title": "Simple Pendulum Applications",
+    "url": "/shm/simple-pendulum-applications",
+    "detail": "27 interactive slides"
   }
 ]
