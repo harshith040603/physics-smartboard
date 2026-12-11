@@ -126,5 +126,13 @@
     "title": "Gravitation - Worksheet 1",
     "url": "/downloads/gravitation/gravitation-worksheet-1-a5.pdf",
     "detail": "4 pages · A5"
+  },
+  {
+    "slug": "shm",
+    "chapter": "SHM",
+    "kind": "Assignment",
+    "title": "SHM, Springs and Pendulum - Worksheet",
+    "url": "/downloads/shm/shm-springs-pendulum-worksheet-a5.pdf",
+    "detail": "4 pages · A5"
   }
 ]
