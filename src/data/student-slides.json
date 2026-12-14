@@ -198,5 +198,13 @@
     "title": "Simple Pendulum Applications",
     "url": "/shm/simple-pendulum-applications",
     "detail": "27 interactive slides"
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "Fluids at Rest",
+    "url": "/fluid-mechanics/fluids-at-rest",
+    "detail": "41 interactive slides"
   }
 ]

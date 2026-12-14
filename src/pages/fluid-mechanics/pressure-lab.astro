@@ -1,0 +1,35 @@
+---
+import StudioLayout from '../../layouts/StudioLayout.astro';
+---
+<StudioLayout title="Pressure Lab - Physics with Harshith" chapterChip="Fluid Mechanics · Fluids at Rest">
+  <section class="screen active lab">
+    <a class="back-btn" href="/fluid-mechanics">‹ Fluid Mechanics</a>
+    <h1>Pressure lab</h1>
+    <section id="vessels">
+      <h2>Three vessels, one depth</h2>
+      <p>Each base has an area of 100 cm². Fill the vessels together and compare their base forces. Use g = 10 m/s².</p>
+      <canvas width="840" height="240" aria-label="Three open vessels with identical bases and different wall slopes"></canvas>
+      <label>Depth (cm) <input type="range" min="0" max="60" value="0"/></label>
+      <label>Liquid <select><option value="1000">Water (1000 kg/m³)</option><option value="800">Oil (800 kg/m³)</option></select></label>
+      <button type="button">Fill vessels</button> <button type="button" data-reset>Reset</button>
+      <p class="result"><output></output></p>
+      <p>Gauge pressure at the base is ρgh. The force from this pressure is ρghA.</p>
+    </section>
+    <section id="lift">
+      <h2>Hydraulic lift</h2>
+      <p>Push the 10 cm² input piston with 50 N. How far will the load rise during a 40 cm stroke?</p>
+      <canvas width="840" height="240" aria-label="Connected input and output pistons moving in opposite directions"></canvas>
+      <label>Input stroke (cm) <input type="range" min="0" max="40" value="0"/></label>
+      <label>Output / input area <select><option value="2">2 ×</option><option value="5">5 ×</option><option value="20" selected>20 ×</option></select></label>
+      <button type="button">Push piston</button> <button type="button" data-reset>Reset</button>
+      <p class="result"><output></output></p>
+      <p>For an ideal lift, F₁/A₁ = F₂/A₂ and A₁x₁ = A₂x₂. Both pistons displace the same liquid volume.</p>
+    </section>
+  </section>
+</StudioLayout>
+<style>
+.lab{max-width:950px;margin:auto}.lab h1{margin:1em 0}.lab section{background:white;border:1px solid #cad7dc;border-radius:15px;padding:clamp(14px,3vw,30px);margin:20px 0;scroll-margin-top:85px}.lab p{line-height:1.55}.lab canvas{width:100%;height:auto;background:#f0f7fa;border-radius:10px;display:block;margin:16px 0}.lab label{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 12px 4px 0}.lab button,.lab select{min-height:44px;padding:6px 12px;border:1px solid #9cb6c3;border-radius:8px;background:white;color:#183d50;font:inherit}.lab button:first-of-type{background:#194c65;color:white}.result{background:#edf7f6;padding:10px;font-weight:700}
+</style>
+<script>
+  import '../../scripts/fluid-pressure-lab';
+</script>

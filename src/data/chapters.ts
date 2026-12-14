@@ -90,4 +90,13 @@ export const chapters: Chapter[] = [
     status: 'ready',
     activities: 6,
   },
+  {
+    slug: 'fluid-mechanics',
+    num: '10',
+    title: 'Fluid ',
+    titleAccent: 'Mechanics',
+    blurb: 'Investigate pressure, depth and hydraulic machines.',
+    status: 'ready',
+    activities: 3,
+  },
 ];
