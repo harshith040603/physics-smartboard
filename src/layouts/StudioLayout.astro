@@ -13,6 +13,7 @@ const path = Astro.url.pathname;
 const isHome = path === '/';
 const isLibrary = ['/library', '/notes', '/worksheets'].some(route => path.startsWith(route));
 const isPractice = path.startsWith('/jee-pyqs');
+const isIpePractice = path.startsWith('/ipe-practice');
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -35,6 +36,7 @@ const isPractice = path.startsWith('/jee-pyqs');
       <a href="/#chapters" aria-current={!isHome && !isLibrary && !isPractice ? 'page' : undefined}>Chapters</a>
       <a href="/library" aria-current={isLibrary ? 'page' : undefined}>Library</a>
       <a href="/jee-pyqs" aria-current={isPractice ? 'page' : undefined}>JEE Practice</a>
+      <a href="/ipe-practice" aria-current={isIpePractice ? 'page' : undefined}>IPE Practice</a>
     </nav>
     <button class="fs-btn" id="fsBtn" onclick="toggleFS()" title="Toggle fullscreen" aria-label="Toggle fullscreen">
       <svg id="fsIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">

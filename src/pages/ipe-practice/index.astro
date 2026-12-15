@@ -1,0 +1,23 @@
+---
+import StudioLayout from '../../layouts/StudioLayout.astro';
+import resources from '../../data/student-library.json';
+const papers = resources.filter(item => item.slug === 'ipe-exam');
+---
+<StudioLayout title="IPE Practice - Physics with Harshith" chapterChip="IPE Practice">
+  <section class="screen active">
+    <div class="hero">
+      <h1>IPE <span class="accent">Practice</span></h1>
+      <p>Practice papers and long-answer questions for the IPE exam.</p>
+    </div>
+    <div class="grid">
+      {papers.map(paper => (
+        <article class="tile">
+          <h3>{paper.title}</h3>
+          <p>{paper.detail}</p>
+          <a class="tile-go" href={paper.url} target="_blank" rel="noopener">Open PDF ↗</a>
+          <a class="tile-go" href={paper.url} download>Download ↓</a>
+        </article>
+      ))}
+    </div>
+  </section>
+</StudioLayout>
