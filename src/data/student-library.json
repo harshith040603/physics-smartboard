@@ -134,5 +134,13 @@
     "title": "SHM, Springs and Pendulum - Worksheet",
     "url": "/downloads/shm/shm-springs-pendulum-worksheet-a5.pdf",
     "detail": "4 pages · A5"
+  },
+  {
+    "slug": "ipe-exam",
+    "chapter": "IPE Exam",
+    "kind": "Assignment",
+    "title": "Oscillations and Gravitation - LAQ",
+    "url": "/downloads/ipe-exam/oscillations-gravitation-laq.pdf",
+    "detail": "4 pages · IPE exam preparation"
   }
 ]
