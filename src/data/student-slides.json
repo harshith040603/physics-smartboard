@@ -206,5 +206,13 @@
     "title": "Fluids at Rest",
     "url": "/fluid-mechanics/fluids-at-rest",
     "detail": "41 interactive slides"
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "Buoyancy and Flotation",
+    "url": "/fluid-mechanics/buoyancy-and-flotation",
+    "detail": "33 interactive slides"
   }
 ]
