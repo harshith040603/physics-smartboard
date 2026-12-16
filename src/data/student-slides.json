@@ -214,5 +214,13 @@
     "title": "Buoyancy and Flotation",
     "url": "/fluid-mechanics/buoyancy-and-flotation",
     "detail": "33 interactive slides"
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "Archimedes and Flotation",
+    "url": "/fluid-mechanics/archimedes-and-flotation",
+    "detail": "36 interactive slides"
   }
 ]
