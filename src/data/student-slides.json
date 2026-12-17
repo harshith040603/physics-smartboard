@@ -230,5 +230,13 @@
     "title": "Practical 1 - Vernier Calipers",
     "url": "/physics-practicals/vernier-calipers",
     "detail": "12 interactive slides"
+  },
+  {
+    "slug": "physics-practicals",
+    "chapter": "Physics Practicals",
+    "kind": "Practicals",
+    "title": "Practical 2 - Screw Gauge",
+    "url": "/physics-practicals/screw-gauge",
+    "detail": "12 interactive slides"
   }
 ]
