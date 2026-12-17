@@ -238,5 +238,13 @@
     "title": "Practical 2 - Screw Gauge",
     "url": "/physics-practicals/screw-gauge",
     "detail": "12 interactive slides"
+  },
+  {
+    "slug": "physics-practicals",
+    "chapter": "Physics Practicals",
+    "kind": "Practicals",
+    "title": "Practical 4 - Simple Pendulum",
+    "url": "/physics-practicals/simple-pendulum",
+    "detail": "12 interactive slides"
   }
 ]
