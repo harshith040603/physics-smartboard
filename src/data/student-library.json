@@ -150,5 +150,13 @@
     "title": "Work, Energy and Power - LAQ",
     "url": "/downloads/ipe-exam/work-energy-power-laq.pdf",
     "detail": "3 pages · IPE exam preparation"
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Assignment",
+    "title": "Fluids - Worksheet",
+    "url": "/downloads/fluid-mechanics/fluids-worksheet-a5.pdf",
+    "detail": "4 pages · A5"
   }
 ]
