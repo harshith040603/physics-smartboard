@@ -222,5 +222,13 @@
     "title": "Archimedes and Flotation",
     "url": "/fluid-mechanics/archimedes-and-flotation",
     "detail": "36 interactive slides"
+  },
+  {
+    "slug": "physics-practicals",
+    "chapter": "Physics Practicals",
+    "kind": "Practicals",
+    "title": "Practical 1 - Vernier Calipers",
+    "url": "/physics-practicals/vernier-calipers",
+    "detail": "12 interactive slides"
   }
 ]

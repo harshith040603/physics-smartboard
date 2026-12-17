@@ -17,7 +17,7 @@ const all = [...resources, ...slides, ...satPapers.map(p => ({
 }))].map(item => ({ ...item, ...additions.find(extra => extra.url === item.url) }));
 const unique = [...new Map(all.map(item => [item.url, item])).values()];
 const chapters = [...new Map(unique.map(item => [item.slug, item.chapter])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
-const kinds = ['Assignment', 'Worksheet', 'Notes', 'Slides'];
+const kinds = ['Assignment', 'Worksheet', 'Practicals', 'Notes', 'Slides'];
 ---
 <StudioLayout title="Student Library - Physics with Harshith" chapterChip="Student Library">
   <section class="screen active library">
@@ -48,8 +48,8 @@ const kinds = ['Assignment', 'Worksheet', 'Notes', 'Slides'];
           </div>
         </div>
         <div class="library-actions">
-          <a href={item.url} target={item.kind === 'Slides' ? undefined : '_blank'} rel="noopener">{item.kind === 'Slides' ? 'Open slides' : 'Open PDF'} ↗</a>
-          {item.kind !== 'Slides' && <a class="download" href={item.url} download>Download ↓</a>}
+          <a href={item.url} target={(item.kind === 'Slides' || item.kind === 'Practicals') ? undefined : '_blank'} rel="noopener">{item.kind === 'Practicals' ? 'Open practical' : item.kind === 'Slides' ? 'Open slides' : 'Open PDF'} ↗</a>
+          {item.kind !== 'Slides' && item.kind !== 'Practicals' && <a class="download" href={item.url} download>Download ↓</a>}
         </div>
       </article>)}
     </div>
@@ -64,6 +64,7 @@ const kinds = ['Assignment', 'Worksheet', 'Notes', 'Slides'];
   const cards = [...document.querySelectorAll<HTMLElement>('.library-card')];
   const params = new URLSearchParams(location.search);
   if ([...chapter.options].some(option => option.value === params.get('chapter'))) chapter.value = params.get('chapter')!;
+  if ([...kind.options].some(option => option.value === params.get('kind'))) kind.value = params.get('kind')!;
   function filter() {
     const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     let count = 0;
