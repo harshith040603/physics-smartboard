@@ -246,5 +246,21 @@
     "title": "Practical 4 - Simple Pendulum",
     "url": "/physics-practicals/simple-pendulum",
     "detail": "12 interactive slides"
+  },
+  {
+    "slug": "physics-practicals",
+    "chapter": "Physics Practicals",
+    "kind": "Practicals",
+    "title": "Practical 6 - Spring Constant",
+    "url": "/physics-practicals/spring-constant",
+    "detail": "8 interactive slides"
+  },
+  {
+    "slug": "physics-practicals",
+    "chapter": "Physics Practicals",
+    "kind": "Practicals",
+    "title": "Practical 10 - Boyle’s Law",
+    "url": "/physics-practicals/boyles-law",
+    "detail": "10 interactive slides"
   }
 ]
