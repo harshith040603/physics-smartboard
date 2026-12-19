@@ -20,7 +20,7 @@ document.querySelectorAll<HTMLElement>('[data-slide-player]').forEach((player) =
   function refresh() {
     const doc = frame.contentDocument;
     if (!doc) return;
-    const total = doc.querySelectorAll('.deck-slide').length;
+    const total = doc.querySelectorAll('.deck-slide').length || doc.querySelectorAll('#deck > section').length;
     if (!total) return;
     const m = /^#(\d+)$/.exec(frame.contentWindow!.location.hash);
     const cur = m ? Math.min(total, Math.max(1, Number(m[1]))) : 1;

@@ -224,6 +224,14 @@
     "detail": "36 interactive slides"
   },
   {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "Flotation, Accelerating Fluids and Flow",
+    "url": "/fluid-mechanics/flotation-accelerating-fluids-and-flow",
+    "detail": "42 interactive slides"
+  },
+  {
     "slug": "physics-practicals",
     "chapter": "Physics Practicals",
     "kind": "Practicals",
