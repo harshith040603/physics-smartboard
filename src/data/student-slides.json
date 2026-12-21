@@ -232,6 +232,14 @@
     "detail": "42 interactive slides"
   },
   {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "Loads, Tilted Liquids and Continuity",
+    "url": "/fluid-mechanics/loads-tilted-liquids-and-continuity",
+    "detail": "31 interactive slides"
+  },
+  {
     "slug": "physics-practicals",
     "chapter": "Physics Practicals",
     "kind": "Practicals",
