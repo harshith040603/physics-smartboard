@@ -152,6 +152,14 @@
     "detail": "3 pages · IPE exam preparation"
   },
   {
+    "slug": "ipe-exam",
+    "chapter": "IPE Exam",
+    "kind": "Assignment",
+    "title": "Thermodynamics LAQ and Solids SAQ",
+    "url": "/downloads/ipe-exam/thermodynamics-laq-and-solids-saq.pdf",
+    "detail": "6 pages · IPE exam preparation"
+  },
+  {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Assignment",
