@@ -97,6 +97,6 @@ export const chapters: Chapter[] = [
     titleAccent: 'Mechanics',
     blurb: 'Investigate pressure, depth and hydraulic machines.',
     status: 'ready',
-    activities: 9,
+    activities: 10,
   },
 ];
