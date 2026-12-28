@@ -203,65 +203,100 @@
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Fluids at Rest",
-    "url": "/fluid-mechanics/fluids-at-rest",
-    "detail": "41 interactive slides"
+    "title": "1 – Pressure in Fluids",
+    "url": "/fluid-mechanics/pressure-in-fluids",
+    "detail": "28 interactive slides",
+    "description": "Explore density, pressure and how pressure changes with depth."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Buoyancy and Flotation",
-    "url": "/fluid-mechanics/buoyancy-and-flotation",
-    "detail": "33 interactive slides"
+    "title": "1B – Lecture 1 Board Work",
+    "url": "/fluid-mechanics/lecture-1-board-work",
+    "detail": "15 interactive slides",
+    "description": "Work through pressure diagrams, liquid columns and hydraulic systems."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Archimedes and Flotation",
-    "url": "/fluid-mechanics/archimedes-and-flotation",
-    "detail": "36 interactive slides"
+    "title": "2 – Pascal’s Law and Manometers",
+    "url": "/fluid-mechanics/pascals-law-and-manometers",
+    "detail": "20 interactive slides",
+    "description": "Use liquid levels to compare pressures and calculate hydraulic forces."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Flotation, Accelerating Fluids and Flow",
-    "url": "/fluid-mechanics/flotation-accelerating-fluids-and-flow",
-    "detail": "42 interactive slides"
+    "title": "3 – Buoyancy and Archimedes",
+    "url": "/fluid-mechanics/buoyancy-and-archimedes",
+    "detail": "27 interactive slides",
+    "description": "Calculate the upward force from the weight of displaced liquid."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Loads, Tilted Liquids and Continuity",
-    "url": "/fluid-mechanics/loads-tilted-liquids-and-continuity",
-    "detail": "31 interactive slides"
+    "title": "4 – Flotation and Melting Ice",
+    "url": "/fluid-mechanics/flotation-and-melting-ice",
+    "detail": "29 interactive slides",
+    "description": "Predict how the water level changes when floating ice melts."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Continuity, Bernoulli and Torricelli",
-    "url": "/fluid-mechanics/continuity-bernoulli-and-torricelli",
-    "detail": "36 interactive slides"
+    "title": "5 – Accelerating Fluids",
+    "url": "/fluid-mechanics/accelerating-fluids",
+    "detail": "17 interactive slides",
+    "description": "Find the slope of a liquid surface in an accelerating tank."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "Torricelli, Range and Venturimeter",
-    "url": "/fluid-mechanics/torricelli-range-and-venturimeter",
-    "detail": "28 interactive slides"
+    "title": "6 – Fluid Flow and Continuity",
+    "url": "/fluid-mechanics/fluid-flow-and-continuity",
+    "detail": "21 interactive slides",
+    "description": "Relate flow speed to the cross-sectional area of a pipe."
   },
   {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Slides",
-    "title": "JEE Main PYQs – Continuity, Bernoulli and Torricelli",
+    "title": "7 – Bernoulli and Venturimeter",
+    "url": "/fluid-mechanics/bernoulli-and-venturimeter",
+    "detail": "22 interactive slides",
+    "description": "Use the pressure drop in a narrow pipe to measure flow."
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "7B – Lecture 7 Extended",
+    "url": "/fluid-mechanics/lecture-7-extended",
+    "detail": "28 interactive slides",
+    "description": "Work through Bernoulli’s equation, water jets and the venturimeter."
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "8 – Torricelli and Range",
+    "url": "/fluid-mechanics/torricelli-and-range",
+    "detail": "19 interactive slides",
+    "description": "Calculate the speed and horizontal range of a water jet."
+  },
+  {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "9 – JEE Main PYQs",
     "url": "/fluid-mechanics/jee-main-pyqs-continuity-bernoulli-torricelli",
-    "detail": "13 interactive slides"
+    "detail": "13 interactive slides",
+    "description": "Review continuity, Bernoulli and Torricelli with previous-year questions and solutions."
   },
   {
     "slug": "physics-practicals",

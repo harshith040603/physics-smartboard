@@ -95,8 +95,8 @@ export const chapters: Chapter[] = [
     num: '10',
     title: 'Fluid ',
     titleAccent: 'Mechanics',
-    blurb: 'Investigate pressure, depth and hydraulic machines.',
+    blurb: 'Explore pressure, buoyancy, fluid flow and water jets.',
     status: 'ready',
-    activities: 10,
+    activities: 13,
   },
 ];

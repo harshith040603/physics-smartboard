@@ -1,21 +1,30 @@
 ---
+import slides from '../../data/student-slides.json';
 import StudioLayout from '../../layouts/StudioLayout.astro';
 import '../../styles/slide-player.css';
+
+export function getStaticPaths() {
+  return slides.filter(item => item.slug === 'fluid-mechanics').map(deck => ({
+    params: { lesson: deck.url.split('/').pop() },
+    props: { deck },
+  }));
+}
+const { deck } = Astro.props;
 ---
-<StudioLayout title="Loads, Tilted Liquids and Continuity - Physics with Harshith" chapterChip="Physics · Fluid Mechanics">
+<StudioLayout title={deck.title + " - Physics with Harshith"} chapterChip="Physics · Fluid Mechanics">
 
   <section id="home" class="screen active">
     <div class="scr-head">
       <button class="back-btn" onclick="location.href='/fluid-mechanics'">‹ Back</button>
       <div>
-        <div class="scr-title">Loads, Tilted Liquids and Continuity</div>
-        <div class="scr-sub">Lecture 5 - Explore raft loads, melting ice, accelerating tanks and fluid flow.</div>
+        <div class="scr-title">{deck.title}</div>
+        <div class="scr-sub">{deck.description}</div>
       </div>
     </div>
 
     <div class="sp" data-slide-player>
       <div class="sp-stage">
-        <iframe class="sp-frame" src="/slides/loads-tilted-liquids-and-continuity.html" title="Loads, Tilted Liquids and Continuity" allowfullscreen></iframe>
+        <iframe class="sp-frame" src={`/slides/${Astro.params.lesson}.html`} title={deck.title} allowfullscreen></iframe>
       </div>
       <div class="sp-bar">
         <button class="sp-btn" data-sp="prev">‹ Previous</button>
