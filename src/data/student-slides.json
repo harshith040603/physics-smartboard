@@ -299,6 +299,15 @@
     "description": "Review continuity, Bernoulli and Torricelli with previous-year questions and solutions."
   },
   {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "10 – Viscosity",
+    "url": "/fluid-mechanics/viscosity",
+    "detail": "35 interactive slides",
+    "description": "Explore viscous drag, Stokes’ law and the terminal speed of a falling sphere."
+  },
+  {
     "slug": "physics-practicals",
     "chapter": "Physics Practicals",
     "kind": "Practicals",
