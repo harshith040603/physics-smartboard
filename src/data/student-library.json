@@ -168,6 +168,14 @@
     "detail": "1 page · IPE exam preparation"
   },
   {
+    "slug": "ipe-exam",
+    "chapter": "IPE Exam",
+    "kind": "Assignment",
+    "title": "Class 11 Physics – IPE SAQ Practice",
+    "url": "/downloads/ipe-exam/nine-ipe-saq-practice-physics-color.pdf",
+    "detail": "3 pages · Color edition"
+  },
+  {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Assignment",
