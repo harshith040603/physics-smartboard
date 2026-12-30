@@ -160,6 +160,14 @@
     "detail": "6 pages · IPE exam preparation"
   },
   {
+    "slug": "ipe-exam",
+    "chapter": "IPE Exam",
+    "kind": "Assignment",
+    "title": "Physics I LAQs – Work, Energy and Power & Oscillations",
+    "url": "/downloads/ipe-exam/nine-physics-laqs-only.pdf",
+    "detail": "1 page · IPE exam preparation"
+  },
+  {
     "slug": "fluid-mechanics",
     "chapter": "Fluid Mechanics",
     "kind": "Assignment",
