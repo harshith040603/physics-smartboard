@@ -308,6 +308,15 @@
     "description": "Explore viscous drag, Stokes’ law and the terminal speed of a falling sphere."
   },
   {
+    "slug": "fluid-mechanics",
+    "chapter": "Fluid Mechanics",
+    "kind": "Slides",
+    "title": "11 – Surface Tension",
+    "url": "/fluid-mechanics/surface-tension",
+    "detail": "34 interactive slides",
+    "description": "Find the pull of a liquid surface and the work done to stretch films, drops and bubbles."
+  },
+  {
     "slug": "physics-practicals",
     "chapter": "Physics Practicals",
     "kind": "Practicals",

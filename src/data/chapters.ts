@@ -97,6 +97,6 @@ export const chapters: Chapter[] = [
     titleAccent: 'Mechanics',
     blurb: 'Explore pressure, buoyancy, fluid flow and water jets.',
     status: 'ready',
-    activities: 14,
+    activities: 15,
   },
 ];
