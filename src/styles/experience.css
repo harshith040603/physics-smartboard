@@ -68,10 +68,15 @@ body :is(.sp-btn.primary, .th-btn.primary, .pw-btn.primary, .pw-card-play) { bac
 body .pw-takeaway { background: #182747; border-radius: 14px; box-shadow: 0 4px 0 #0a1c3b25; }
 .site-footer { background: #e8edfa; border-top-color: #cfd8ed; }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   body .topbar { flex-wrap: wrap; gap: 4px 12px; padding-top: 8px; }
   .brand-logo { width: 122px; }
   .site-nav { order: 3; width: 100%; justify-content: space-between; gap: 0; padding-bottom: 4px; }
   .site-nav a { font-size: .72rem; padding: 9px 7px; white-space: nowrap; }
   body .fs-btn { margin-left: auto; }
+}
+
+@media (max-width: 540px) {
+  .site-nav { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+  .site-nav a { padding: 12px 2px; font-size: clamp(10px, 3vw, 13px); }
 }

@@ -13,6 +13,7 @@ const path = Astro.url.pathname;
 const isHome = path === '/';
 const isLibrary = ['/library', '/notes', '/worksheets'].some(route => path.startsWith(route));
 const isPractice = path.startsWith('/jee-pyqs');
+const isRevision = path.startsWith('/jee-revision');
 const isIpePractice = path.startsWith('/ipe-practice');
 ---
 <!DOCTYPE html>
@@ -33,9 +34,10 @@ const isIpePractice = path.startsWith('/ipe-practice');
     </a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="/#experiments">Labs</a>
-      <a href="/#chapters" aria-current={!isHome && !isLibrary && !isPractice ? 'page' : undefined}>Chapters</a>
+      <a href="/#chapters" aria-current={!isHome && !isLibrary && !isPractice && !isRevision && !isIpePractice ? 'page' : undefined}>Chapters</a>
       <a href="/library" aria-current={isLibrary ? 'page' : undefined}>Library</a>
       <a href="/jee-pyqs" aria-current={isPractice ? 'page' : undefined}>JEE Practice</a>
+      <a href="/jee-revision" aria-current={isRevision ? 'page' : undefined}>JEE Revision</a>
       <a href="/ipe-practice" aria-current={isIpePractice ? 'page' : undefined}>IPE Practice</a>
     </nav>
     <button class="fs-btn" id="fsBtn" onclick="toggleFS()" title="Toggle fullscreen" aria-label="Toggle fullscreen">
